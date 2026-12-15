@@ -40,3 +40,9 @@ no_implicit_optional = true
 [[tool.mypy.overrides]]
 module = "mateen_core.*"
 disallow_untyped_defs = true
+
+[[tool.mypy.overrides]]
+# NumPy's shape-typed stubs differ between NumPy releases (tuple[int] vs tuple[int, ...]), so
+# reassigning array variables type-checks on some versions only. Not a runtime concern.
+module = ["mateen_core.align", "mateen_asr.streaming"]
+disable_error_code = ["assignment"]
