@@ -12,7 +12,7 @@
 
 ## Windows
 ```powershell
-git clone https://github.com/OWNER/mateen.git; cd mateen
+git clone https://github.com/Username1234436930492678349876/mateen.git; cd mateen
 Set-ExecutionPolicy -Scope Process Bypass
 scripts\setup.ps1                 # -NoGpu to skip CUDA wheels, -Python "py -3.13" to choose Python
 scripts\download-model.ps1        # or -Model small for CPU-only

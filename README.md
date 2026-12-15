@@ -6,7 +6,7 @@
 Hide a passage, recite it from memory, and Mateen listens. It reveals the words you got right,
 flags real memorization mistakes, and says *uncertain* when it cannot tell.
 
-[![CI](https://github.com/OWNER/mateen/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/mateen/actions/workflows/ci.yml)
+[![CI](https://github.com/Username1234436930492678349876/mateen/actions/workflows/ci.yml/badge.svg)](https://github.com/Username1234436930492678349876/mateen/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-0E4D3C.svg)](LICENSE)
 [![Data: see data/README](https://img.shields.io/badge/texts-PD%20%2F%20CC%20BY--NC--SA-B08A3E.svg)](data/README.md)
 ![Status: alpha](https://img.shields.io/badge/status-alpha-A3362E.svg)
@@ -25,7 +25,8 @@ is marked, and the next word is underlined. Words not yet reached stay hidden.</
 > **Project status: alpha (v0.1).** The alignment engine, Arabic normalization, backend and
 > web client are implemented and covered by automated tests, and the speech model has been run
 > on a consumer GPU. **Accuracy on real Arabic recitation has not been measured yet**, and the
-> Android app has not been run on a phone. See [Test results](docs/TEST_RESULTS.md) and
+> Android app has not been run on a phone. Also untested: browser microphone capture, the
+> experimental NeMo engine, and running the CI workflow on GitHub. See [Test results](docs/TEST_RESULTS.md) and
 > [Known limitations](docs/KNOWN_LIMITATIONS.md) before relying on it.
 
 ## Why Mateen?
@@ -103,7 +104,7 @@ Requirements: Windows 10/11, Python 3.10 or newer, and Chrome or Edge. An NVIDIA
 of VRAM is strongly recommended (see [hardware](#hardware-and-performance)).
 
 ```powershell
-git clone https://github.com/OWNER/mateen.git
+git clone https://github.com/Username1234436930492678349876/mateen.git
 cd mateen
 Set-ExecutionPolicy -Scope Process Bypass   # this window only, no admin needed
 
@@ -202,5 +203,12 @@ labelled `good first issue`. Please follow the [Code of Conduct](CODE_OF_CONDUCT
 
 ## License
 
-Source code: [Apache License 2.0](LICENSE). Bundled texts, fonts and third-party components keep
-their own licences. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [data/README.md](data/README.md).
+| Part | Licence |
+|---|---|
+| Source code (`backend/`, `web/` code, `flutter_app/lib`, `scripts/`, docs) | [Apache License 2.0](LICENSE) |
+| `data/matn/bayquniyya.json`, `data/matn/safinat_naja.json` | **CC BY-NC-SA 4.0** (OpenITI transcriptions; non-commercial, share-alike) |
+| `data/matn/risala_jamia.json` (31-word opening) | Public domain |
+| Amiri and Noto Sans Arabic fonts | SIL Open Font License 1.1 |
+
+The Apache-2.0 licence does **not** apply to the text assets. Details:
+[data/README.md](data/README.md) · [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

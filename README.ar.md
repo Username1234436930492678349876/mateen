@@ -99,7 +99,7 @@ NVIDIA بذاكرة 4 غيغابايت أو أكثر (انظر [العتاد و�
 </div>
 
 ```powershell
-git clone https://github.com/OWNER/mateen.git
+git clone https://github.com/Username1234436930492678349876/mateen.git
 cd mateen
 Set-ExecutionPolicy -Scope Process Bypass   # لهذه النافذة فقط، ولا يحتاج صلاحيات المدير
 
@@ -178,7 +178,8 @@ scripts\start-backend.ps1 -Device cpu -Model small -Offline
 
 ## الترخيص
 
-الشيفرة البرمجية: [رخصة أباتشي 2.0](LICENSE). وللنصوص والخطوط والمكوّنات الخارجية تراخيصها
-الخاصة: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) و[data/README.md](data/README.md).
+الشيفرة البرمجية وحدها: [رخصة أباتشي 2.0](LICENSE). ولا تشمل هذه الرخصة ملفات النصوص: فالبيقونية
+وسفينة النجاة (نُسخ OpenITI) مرخَّصتان بـ CC BY-NC-SA 4.0 لغير الأغراض التجارية، ومقدّمة الرسالة
+الجامعة في الملك العام، والخطوط برخصة SIL OFL 1.1. التفاصيل: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) و[data/README.md](data/README.md).
 
 </div>
