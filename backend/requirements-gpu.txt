@@ -1,0 +1,5 @@
+# NVIDIA CUDA 12 + cuDNN 9 runtime libraries for CTranslate2 4.x (faster-whisper) on Windows/Linux.
+# No system-wide CUDA toolkit install is required; mateen_asr/cuda_windows.py adds these DLLs
+# to the search path. Requires a recent NVIDIA driver (CUDA 12 capable).
+nvidia-cublas-cu12
+nvidia-cudnn-cu12>=9,<10

@@ -1,0 +1,38 @@
+name: mateen
+description: Mateen (متين) - recitation companion for memorizing Islamic scholarly texts.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"   # Flutter >= 3.27 (uses CardThemeData)
+
+# NOTE: these constraints were chosen in an environment without access to pub.dev.
+# If `flutter pub get` fails to resolve, run `flutter pub upgrade --major-versions`
+# and re-run the tests (see HANDOFF.md).
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.2
+  web_socket_channel: ^3.0.1
+  shared_preferences: ^2.3.2
+  record: ^7.2.0
+  file_picker: ^8.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Regular.ttf
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+    - family: NotoSansArabic
+      fonts:
+        - asset: assets/fonts/NotoSansArabic-Variable.ttf

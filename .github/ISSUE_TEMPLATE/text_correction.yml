@@ -1,0 +1,16 @@
+name: Text correction or new text
+description: A wording problem in a bundled matn, or a proposal to add a text
+labels: [texts]
+body:
+  - type: input
+    id: text
+    attributes: {label: Text and unit/word id, placeholder: "safinat_naja, unit p12"}
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes: {label: What is wrong / what should be added?}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence, description: "Edition, page, link or scan. Corrections without a citable source cannot be accepted (see data/sources/SOURCES.md)."}
+    validations: {required: true}

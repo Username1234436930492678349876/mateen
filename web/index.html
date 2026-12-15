@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>متين — اختبار التسميع</title>
+<link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">متين<small data-i18n="tagline">رفيق حفظ المتون</small></div>
+  <nav class="nav" aria-label="main">
+    <button data-view="library" aria-current="page" data-i18n="nav_library">المكتبة</button>
+    <button data-view="recite" data-i18n="nav_recite">التسميع</button>
+    <button data-view="history" data-i18n="nav_history">السجل والمراجعة</button>
+    <button data-view="import" data-i18n="nav_import">استيراد نص</button>
+    <button data-view="settings" data-i18n="nav_settings">الإعدادات</button>
+  </nav>
+  <div class="status">
+    <span><i class="dot" id="conn-dot"></i><span id="conn-text">…</span></span>
+    <span><i class="dot" id="eng-dot"></i><span id="eng-text">…</span></span>
+  </div>
+</header>
+
+<main>
+  <!-- LIBRARY -->
+  <section id="view-library">
+    <div id="lib-index">
+      <h1 data-i18n="library_title">المكتبة</h1>
+      <p class="muted" data-i18n="library_intro">اختر متنًا، ثم حدّد المقطع الذي تحفظه بالنقر على أول كلمة وآخر كلمة.</p>
+      <ul class="toc" id="lib-list"></ul>
+    </div>
+    <div id="text-detail" class="hidden-el">
+      <button class="btn" id="back-lib" data-i18n="back">رجوع</button>
+      <div class="detail-head" style="margin-top:16px">
+        <div>
+          <h1 class="detail-title" id="d-title"></h1>
+          <div class="muted" id="d-meta"></div>
+        </div>
+        <span id="d-badge"></span>
+      </div>
+      <div id="d-notice"></div>
+      <div class="tools">
+        <label><input type="checkbox" id="opt-tashkeel" checked> <span data-i18n="show_tashkeel">إظهار التشكيل</span></label>
+        <label><span data-i18n="font_size">حجم الخط</span> <input type="range" id="opt-size" min="20" max="44" value="30"></label>
+        <label><input type="checkbox" id="opt-memo"> <span data-i18n="memo_mode">وضع الحفظ (إخفاء الفقرات بالنقر)</span></label>
+        <button class="btn" id="d-sources" data-i18n="sources_btn">المصادر والنسخ</button>
+      </div>
+      <div id="d-sources-box" class="hidden-el notice" style="border-color:var(--emerald);background:var(--parchment)"></div>
+      <div class="reader" id="reader"></div>
+    </div>
+  </section>
+
+  <!-- RECITE -->
+  <section id="view-recite" class="hidden-el">
+    <div id="recite-empty">
+      <h1 data-i18n="nav_recite">التسميع</h1>
+      <p class="muted" data-i18n="recite_empty">اختر مقطعًا من المكتبة أولًا.</p>
+    </div>
+    <div id="recite-live" class="hidden-el">
+      <div class="recite-head">
+        <h1 class="recite-title" id="r-title"></h1>
+        <span class="muted small" id="r-range"></span>
+      </div>
+      <div class="progress"><i id="r-progress"></i></div>
+      <div id="r-sim-warning" class="notice hidden-el"></div>
+      <div class="lawh" id="lawh" aria-live="polite"></div>
+      <div id="r-results" class="hidden-el"></div>
+      <div class="debug hidden-el" id="debug">
+        <h3 data-i18n="debug_title">لوحة التشخيص</h3>
+        <div class="row small"><span data-i18n="asr_committed">نص التعرّف المثبّت</span></div>
+        <pre id="dbg-committed"></pre>
+        <div class="row small"><span data-i18n="asr_partial">نص مؤقت (قد يتغير)</span></div>
+        <pre id="dbg-partial"></pre>
+        <div class="row small" id="dbg-stream"></div>
+        <h3 style="margin-top:14px" data-i18n="debug_ops">قرارات المحاذاة</h3>
+        <div style="max-height:260px;overflow:auto"><table id="dbg-ops"></table></div>
+        <h3 style="margin-top:14px" data-i18n="debug_events">الأحداث</h3>
+        <pre id="dbg-events"></pre>
+        <fieldset>
+          <legend data-i18n="sim_title">إدخال محاكى (للتطوير فقط — ليس تعرّفًا صوتيًا)</legend>
+          <div class="row"><input type="text" id="sim-text" style="flex:1;min-width:240px;font-family:var(--matn);font-size:20px" placeholder="اكتب ما يُفترض أن التعرّف سمعه">
+          <button class="btn" id="sim-send" data-i18n="sim_send">أرسل</button></div>
+        </fieldset>
+      </div>
+    </div>
+    <div class="dock hidden-el" id="dock">
+      <div class="dock-inner">
+        <button class="btn" id="b-restart" data-i18n="restart">من البداية</button>
+        <button class="btn" id="b-reveal" data-i18n="reveal">اكشف المقطع</button>
+        <button class="btn" id="b-hint" data-i18n="hint">الكلمة التالية</button>
+        <button class="mic" id="b-mic" aria-label="microphone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+        </button>
+        <div class="meter"><span><span data-i18n="m_correct">صحيح</span> <b id="m-c">0</b></span><span><span data-i18n="m_errors">أخطاء</span> <b id="m-e">0</b></span><span><span data-i18n="m_uncertain">غير مؤكد</span> <b id="m-u">0</b></span></div>
+        <button class="btn" id="b-finish" data-i18n="finish">إنهاء وعرض النتيجة</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTORY -->
+  <section id="view-history" class="hidden-el">
+    <h1 data-i18n="nav_history">السجل والمراجعة</h1>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="revision" aria-selected="true" data-i18n="tab_revision">للمراجعة</button>
+      <button role="tab" data-tab="sessions" data-i18n="tab_sessions">الجلسات</button>
+      <button role="tab" data-tab="mistakes" data-i18n="tab_mistakes">سجل الأخطاء</button>
+      <button role="tab" data-tab="progress" data-i18n="tab_progress">التقدم</button>
+    </div>
+    <div id="hist-body"></div>
+  </section>
+
+  <!-- IMPORT -->
+  <section id="view-import" class="hidden-el">
+    <h1 data-i18n="import_title">استيراد نص</h1>
+    <p class="muted" data-i18n="import_intro">الصق نص نسختك كما هو. لا يغيّر متين أي كلمة. استخدم سطرًا يبدأ بـ «# » لعنوان باب و«## » لعنوان فصل، وسطرًا فارغًا بين الفقرات، و«…» أو « * » بين شطري البيت.</p>
+    <div class="form">
+      <label><span data-i18n="f_title">عنوان النص</span><input type="text" id="imp-title"></label>
+      <label><span data-i18n="f_author">المؤلف</span><input type="text" id="imp-author"></label>
+      <div class="row">
+        <label><span data-i18n="f_mode">طريقة التقسيم</span>
+          <select id="imp-mode"><option value="auto" data-i18n="mode_auto">تلقائي</option><option value="lines" data-i18n="mode_lines">كل سطر وحدة</option></select></label>
+        <label><span data-i18n="f_file">أو اختر ملفًا (TXT / JSON)</span><input type="file" id="imp-file" accept=".txt,.json,text/plain,application/json"></label>
+      </div>
+      <label><span data-i18n="f_text">النص</span><textarea id="imp-text" dir="rtl"></textarea></label>
+      <div class="row"><button class="btn" id="imp-preview" data-i18n="preview">معاينة</button>
+        <button class="btn primary" id="imp-confirm" disabled data-i18n="confirm_import">حفظ في المكتبة</button></div>
+      <div id="imp-out"></div>
+    </div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="view-settings" class="hidden-el">
+    <h1 data-i18n="nav_settings">الإعدادات</h1>
+    <div class="form">
+      <fieldset><legend data-i18n="s_display">العرض</legend>
+        <label><span data-i18n="s_lang">لغة الواجهة</span><select id="s-lang"><option value="ar">العربية</option><option value="en">English</option></select></label>
+        <label><span data-i18n="s_theme">المظهر</span><select id="s-theme"><option value="light" data-i18n="light">فاتح</option><option value="dark" data-i18n="dark">داكن</option></select></label>
+      </fieldset>
+      <fieldset><legend data-i18n="s_feedback">التنبيه على الخطأ</legend>
+        <label class="check"><input type="checkbox" id="s-vibrate"> <span data-i18n="s_vibrate">اهتزاز (على الأجهزة الداعمة)</span></label>
+        <label class="check"><input type="checkbox" id="s-sound"> <span data-i18n="s_sound">صوت خفيف (يُشغَّل فقط أثناء الصمت)</span></label>
+        <label class="check"><input type="checkbox" id="s-autoreveal"> <span data-i18n="s_autoreveal">إظهار الكلمة الصحيحة تلقائيًا عند الخطأ</span></label>
+        <label class="check"><input type="checkbox" id="s-strict"> <span data-i18n="s_strict">وضع صارم (الأخطاء القريبة تُعدّ أخطاء)</span></label>
+        <label><span data-i18n="s_confirm">عدد الكلمات قبل تأكيد الخطأ</span><input type="number" id="s-confirm" min="0" max="6" value="2"></label>
+      </fieldset>
+      <fieldset><legend data-i18n="s_privacy">الخصوصية والتشخيص</legend>
+        <label class="check"><input type="checkbox" id="s-debug"> <span data-i18n="s_debug">وضع التشخيص (عرض نص التعرّف وقرارات المحاذاة)</span></label>
+        <label class="check"><input type="checkbox" id="s-retain"> <span data-i18n="s_retain">حفظ تسجيل الجلسة على هذا الجهاز (للتشخيص)</span></label>
+        <button class="btn danger" id="s-delete" data-i18n="s_delete">حذف جميع الجلسات والتسجيلات</button>
+      </fieldset>
+      <fieldset><legend data-i18n="s_backend">الاتصال بالخادم المحلي</legend>
+        <label><span data-i18n="s_token">رمز الوصول (يظهر في نافذة الخادم)</span><input type="password" id="s-token"></label>
+        <button class="btn" id="s-save-token" data-i18n="save">حفظ</button>
+        <pre class="small muted" id="s-info" style="white-space:pre-wrap"></pre>
+      </fieldset>
+    </div>
+  </section>
+</main>
+
+<div class="selbar hidden-el" id="selbar">
+  <span class="muted small" data-i18n="sel_label">المقطع المختار:</span>
+  <span class="range" id="sel-range"></span>
+  <button class="btn" id="sel-clear" data-i18n="clear">مسح</button>
+  <button class="btn primary" id="sel-start" data-i18n="start_recite">ابدأ التسميع</button>
+</div>
+
+<script src="/static/i18n.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

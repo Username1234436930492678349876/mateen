@@ -1,0 +1,40 @@
+[
+ {
+  "config": {
+   "trials": 400,
+   "seed": 7,
+   "asr_noise": 0.05,
+   "strict": true
+  },
+  "counts": {
+   "words": 20311,
+   "err": 412,
+   "tp": 412,
+   "fp": 537,
+   "fn_accept": 0,
+   "err_uncertain": 0,
+   "ok_uncertain": 388,
+   "noise_words": 970,
+   "noise_false_alert": 537,
+   "noise_uncertain": 388,
+   "skipped_wrongly": 0,
+   "selfcorr_near": 74,
+   "selfcorr_near_found": 74,
+   "selfcorr_far": 86,
+   "selfcorr_restart": 6,
+   "selfcorr_restart_found": 4,
+   "selfcorr_far_found": 3
+  },
+  "precision": 0.4341,
+  "recall": 1.0,
+  "errors_flagged_uncertain": 0.0,
+  "false_acceptance_rate": 0.0,
+  "false_alerts_per_100_words": 2.644,
+  "asr_noise_false_alert_rate": 0.5536,
+  "self_correction_recall": {
+   "selfcorr_near": 1.0,
+   "selfcorr_far": 0.0349,
+   "selfcorr_restart": 0.6667
+  }
+ }
+]

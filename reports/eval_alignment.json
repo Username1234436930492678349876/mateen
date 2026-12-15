@@ -1,0 +1,78 @@
+[
+ {
+  "config": {
+   "trials": 400,
+   "seed": 7,
+   "asr_noise": 0.0,
+   "strict": false
+  },
+  "counts": {
+   "words": 20217,
+   "err": 402,
+   "tp": 330,
+   "fp": 0,
+   "fn_accept": 0,
+   "err_uncertain": 72,
+   "ok_uncertain": 0,
+   "noise_words": 0,
+   "noise_false_alert": 0,
+   "noise_uncertain": 0,
+   "skipped_wrongly": 0,
+   "selfcorr_far": 56,
+   "selfcorr_restart": 14,
+   "selfcorr_restart_found": 10,
+   "selfcorr_near": 71,
+   "selfcorr_near_found": 71,
+   "selfcorr_far_found": 1
+  },
+  "precision": 1.0,
+  "recall": 0.8209,
+  "errors_flagged_uncertain": 0.1791,
+  "false_acceptance_rate": 0.0,
+  "false_alerts_per_100_words": 0.0,
+  "asr_noise_false_alert_rate": null,
+  "self_correction_recall": {
+   "selfcorr_near": 1.0,
+   "selfcorr_far": 0.0179,
+   "selfcorr_restart": 0.7143
+  }
+ },
+ {
+  "config": {
+   "trials": 400,
+   "seed": 7,
+   "asr_noise": 0.05,
+   "strict": false
+  },
+  "counts": {
+   "words": 20311,
+   "err": 412,
+   "tp": 331,
+   "fp": 4,
+   "fn_accept": 0,
+   "err_uncertain": 81,
+   "ok_uncertain": 921,
+   "noise_words": 970,
+   "noise_false_alert": 4,
+   "noise_uncertain": 921,
+   "skipped_wrongly": 0,
+   "selfcorr_near": 74,
+   "selfcorr_near_found": 74,
+   "selfcorr_far": 86,
+   "selfcorr_restart": 6,
+   "selfcorr_restart_found": 4,
+   "selfcorr_far_found": 3
+  },
+  "precision": 0.9881,
+  "recall": 0.8034,
+  "errors_flagged_uncertain": 0.1966,
+  "false_acceptance_rate": 0.0,
+  "false_alerts_per_100_words": 0.02,
+  "asr_noise_false_alert_rate": 0.0041,
+  "self_correction_recall": {
+   "selfcorr_near": 1.0,
+   "selfcorr_far": 0.0349,
+   "selfcorr_restart": 0.6667
+  }
+ }
+]

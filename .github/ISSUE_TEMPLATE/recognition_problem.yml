@@ -1,0 +1,20 @@
+name: Recitation judged wrongly
+description: A correct word was marked wrong, or a real mistake was missed
+labels: [accuracy, triage]
+body:
+  - type: input
+    id: text
+    attributes: {label: Text and passage, placeholder: "bayquniyya, verse 3"}
+    validations: {required: true}
+  - type: textarea
+    id: said
+    attributes: {label: What you actually recited}
+    validations: {required: true}
+  - type: textarea
+    id: shown
+    attributes: {label: What Mateen showed, description: "Paste the debug panel's committed text and alignment table if possible (Settings → debug mode)."}
+    validations: {required: true}
+  - type: dropdown
+    id: kind
+    attributes: {label: Kind, options: [False alert (correct word marked wrong), Missed mistake, Wrong position / lost track, Other]}
+    validations: {required: true}

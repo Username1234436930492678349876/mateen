@@ -1,0 +1,395 @@
+{
+ "schema": "mateen.matn/1",
+ "id": "bayquniyya",
+ "title_ar": "المنظومة البيقونية",
+ "title_translit": "al-Manẓūma al-Bayqūniyya",
+ "author_ar": "عمر (أو طه) بن محمد بن فتوح البيقوني الدمشقي",
+ "author_death_ah": 1080,
+ "subject_ar": "مصطلح الحديث",
+ "form": "poetry",
+ "edition": {
+  "base": "دار المغني للنشر والتوزيع، الطبعة الأولى 1420هـ - 1999م (via Shamela 8567 / OpenITI)",
+  "openiti_uri": "1080IbnMuhammadBayquniDimashqi.ManzumaBayquniyya.Shamela0008567-ara1"
+ },
+ "sources": [
+  {
+   "id": "shamela8567",
+   "kind": "OpenITI digital text",
+   "uri": "1080IbnMuhammadBayquniDimashqi.ManzumaBayquniyya.Shamela0008567-ara1",
+   "repo": "https://github.com/OpenITI/1100AH"
+  },
+  {
+   "id": "jk010967",
+   "kind": "OpenITI digital text (collated for variants)",
+   "uri": "1080IbnMuhammadBayquniDimashqi.ManzumaBayquniyya.JK010967-ara1",
+   "repo": "https://github.com/OpenITI/1100AH"
+  }
+ ],
+ "rights": {
+  "text": "Public domain (author d. c. 1080 AH).",
+  "digital_edition": {
+   "name": "CC BY-NC-SA 4.0",
+   "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "note": "Digital transcription distributed by the Open Islamicate Texts Initiative (OpenITI, Zenodo DOI 10.5281/zenodo.3082463). The underlying pre-modern text is in the public domain; the OpenITI digital edition carries CC BY-NC-SA 4.0. Re-check before any commercial distribution."
+  }
+ },
+ "verification": {
+  "status": "digital-source",
+  "method": "Copied verbatim from OpenITI; collated word-by-word against a second OpenITI witness.",
+  "note": "Not yet checked against a printed edition by a human."
+ },
+ "chapters": [
+  {
+   "id": "main",
+   "title_ar": "المنظومة",
+   "sections": [
+    {
+     "id": "main.s1",
+     "title_ar": "الأبيات",
+     "units": [
+      {
+       "id": "v1",
+       "type": "verse",
+       "number": 1,
+       "hemistichs": [
+        "أبدأ بالحمد مصليا على",
+        "محمد خير نبي أرسلا"
+       ]
+      },
+      {
+       "id": "v2",
+       "type": "verse",
+       "number": 2,
+       "hemistichs": [
+        "وذي من أقسام الحديث عده",
+        "وكل واحد أتى وحده"
+       ]
+      },
+      {
+       "id": "v3",
+       "type": "verse",
+       "number": 3,
+       "hemistichs": [
+        "أولها الصحيح وهو ما اتصل",
+        "إسناده ولم يشذ أو يعل"
+       ]
+      },
+      {
+       "id": "v4",
+       "type": "verse",
+       "number": 4,
+       "hemistichs": [
+        "يرويه عدل ضابط عن مثله",
+        "معتمد في ضبطه ونقله"
+       ]
+      },
+      {
+       "id": "v5",
+       "type": "verse",
+       "number": 5,
+       "hemistichs": [
+        "والحسن المعروف طرقا وغدت",
+        "رجاله لا كالصحيح اشتهرت"
+       ]
+      },
+      {
+       "id": "v6",
+       "type": "verse",
+       "number": 6,
+       "hemistichs": [
+        "وكل ما عن رتبة الحسن قصر",
+        "فهو الضعيف وهو أقساما كثر"
+       ]
+      },
+      {
+       "id": "v7",
+       "type": "verse",
+       "number": 7,
+       "hemistichs": [
+        "وما أضيف للنبي المرفوع",
+        "وما لتابع هو المقطوع"
+       ]
+      },
+      {
+       "id": "v8",
+       "type": "verse",
+       "number": 8,
+       "hemistichs": [
+        "والمسند المتصل الإسناد من",
+        "راويه حتى المصطفى ولم يبن"
+       ]
+      },
+      {
+       "id": "v9",
+       "type": "verse",
+       "number": 9,
+       "hemistichs": [
+        "وما بسمع كل راو يتصل",
+        "إسناده للمصطفى فالمتصل"
+       ]
+      },
+      {
+       "id": "v10",
+       "type": "verse",
+       "number": 10,
+       "hemistichs": [
+        "مسلسل قل ما على وصف أتى",
+        "مثل أما والله أنبأني الفتى"
+       ]
+      },
+      {
+       "id": "v11",
+       "type": "verse",
+       "number": 11,
+       "hemistichs": [
+        "كذاك قد حدثنيه قائما",
+        "أو بعد أن حدثني تبسما"
+       ]
+      },
+      {
+       "id": "v12",
+       "type": "verse",
+       "number": 12,
+       "hemistichs": [
+        "عزيز مروي اثنين أو ثلاثه",
+        "مشهور مروي فوق ما ثلاثه"
+       ]
+      },
+      {
+       "id": "v13",
+       "type": "verse",
+       "number": 13,
+       "hemistichs": [
+        "معنعن كعن سعيد عن كرم",
+        "ومبهم ما فيه راو لم يسم"
+       ]
+      },
+      {
+       "id": "v14",
+       "type": "verse",
+       "number": 14,
+       "hemistichs": [
+        "وكل ما قلت رجاله علا",
+        "وضده ذاك الذي قد نزلا"
+       ]
+      },
+      {
+       "id": "v15",
+       "type": "verse",
+       "number": 15,
+       "hemistichs": [
+        "وما أضفته إلى الأصحاب من",
+        "قول وفعل فهو موقوف زكن"
+       ]
+      },
+      {
+       "id": "v16",
+       "type": "verse",
+       "number": 16,
+       "hemistichs": [
+        "ومرسل منه الصحابي سقط",
+        "وقل غريب ما روى راو فقط"
+       ]
+      },
+      {
+       "id": "v17",
+       "type": "verse",
+       "number": 17,
+       "hemistichs": [
+        "وكل ما لم يتصل بحال",
+        "إسناده منقطع الأوصال"
+       ]
+      },
+      {
+       "id": "v18",
+       "type": "verse",
+       "number": 18,
+       "hemistichs": [
+        "والمعضل الساقط منه اثنان",
+        "وما أتى مدلسا نوعان"
+       ]
+      },
+      {
+       "id": "v19",
+       "type": "verse",
+       "number": 19,
+       "hemistichs": [
+        "الأول: الاسقاط للشيخ وأن",
+        "ينقل عمن فوقه بعن وأن"
+       ]
+      },
+      {
+       "id": "v20",
+       "type": "verse",
+       "number": 20,
+       "hemistichs": [
+        "والثان: لا يسقطه لكن يصف",
+        "أوصافه بما به لا ينعرف"
+       ]
+      },
+      {
+       "id": "v21",
+       "type": "verse",
+       "number": 21,
+       "hemistichs": [
+        "وما يخلف ثقة به الملأ",
+        "فالشاذ والمقلوب قسمان تلا"
+       ]
+      },
+      {
+       "id": "v22",
+       "type": "verse",
+       "number": 22,
+       "hemistichs": [
+        "إبدال راو ما براو قسم",
+        "وقلب إسناد لمتن قسم"
+       ]
+      },
+      {
+       "id": "v23",
+       "type": "verse",
+       "number": 23,
+       "hemistichs": [
+        "والفرد ما قيدته بثقة",
+        "أو جمع أو قصر على رواية"
+       ]
+      },
+      {
+       "id": "v24",
+       "type": "verse",
+       "number": 24,
+       "hemistichs": [
+        "وما بعلة غموض أو خفا",
+        "معلل عندهم قد عرفا"
+       ]
+      },
+      {
+       "id": "v25",
+       "type": "verse",
+       "number": 25,
+       "hemistichs": [
+        "وذو اختلاف سند أو متن",
+        "مضطرب عند أهيل الفن"
+       ]
+      },
+      {
+       "id": "v26",
+       "type": "verse",
+       "number": 26,
+       "hemistichs": [
+        "والمدرجات في الحديث ما أتت",
+        "من بعض ألفاظ الرواة اتصلت"
+       ]
+      },
+      {
+       "id": "v27",
+       "type": "verse",
+       "number": 27,
+       "hemistichs": [
+        "وما روى كل قرين عن أخه",
+        "مدبج فأعرفه حقا وانتخه"
+       ]
+      },
+      {
+       "id": "v28",
+       "type": "verse",
+       "number": 28,
+       "hemistichs": [
+        "متفق لفظا وخطا متفق",
+        "وضده فيما ذكرنا المفترق"
+       ]
+      },
+      {
+       "id": "v29",
+       "type": "verse",
+       "number": 29,
+       "hemistichs": [
+        "مؤتلف متقق الخط فقط",
+        "وضده مختلف فاخش الغلط"
+       ]
+      },
+      {
+       "id": "v30",
+       "type": "verse",
+       "number": 30,
+       "hemistichs": [
+        "والمنكر الفرد به راو غدا",
+        "تعديله لا يحمل التفردا"
+       ]
+      },
+      {
+       "id": "v31",
+       "type": "verse",
+       "number": 31,
+       "hemistichs": [
+        "متروكه ما واحد به انفرد",
+        "وأجمعوا لضعفه فهو كرد"
+       ]
+      },
+      {
+       "id": "v32",
+       "type": "verse",
+       "number": 32,
+       "hemistichs": [
+        "والكذب المختلق المصنوع",
+        "على النبي فذلك الموضوع"
+       ]
+      },
+      {
+       "id": "v33",
+       "type": "verse",
+       "number": 33,
+       "hemistichs": [
+        "وقد أتت كالجوهر المكنون",
+        "سميتها منظومة البيقوني"
+       ]
+      },
+      {
+       "id": "v34",
+       "type": "verse",
+       "number": 34,
+       "hemistichs": [
+        "فوق الثلاثين بأربع أتت",
+        "أقسامها تمت بخير ختمت"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "word_ids": [
+    "v2.w9"
+   ],
+   "type": "replace",
+   "readings": [
+    {
+     "source": "shamela8567",
+     "text": "وحده"
+    },
+    {
+     "source": "jk010967",
+     "text": "وعده"
+    }
+   ]
+  },
+  {
+   "word_ids": [
+    "v15.w10"
+   ],
+   "type": "replace",
+   "readings": [
+    {
+     "source": "shamela8567",
+     "text": "زكن"
+    },
+    {
+     "source": "jk010967",
+     "text": "وكن"
+    }
+   ]
+  }
+ ]
+}

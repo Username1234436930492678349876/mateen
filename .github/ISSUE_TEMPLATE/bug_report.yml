@@ -1,0 +1,19 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug, triage]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: Include what you expected instead.}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to reproduce}
+    validations: {required: true}
+  - type: input
+    id: env
+    attributes: {label: Environment, placeholder: "Windows 11, Python 3.12, RTX 3060 / CPU, Chrome 130, Mateen 0.1.0"}
+    validations: {required: true}
+  - type: textarea
+    id: logs
+    attributes: {label: Backend log / debug panel output, render: text, description: "Remove your access token. Do not attach recordings unless you are happy to share them publicly."}

@@ -1,0 +1,125 @@
+{
+ "schema": "mateen.matn/1",
+ "id": "risala_jamia",
+ "title_ar": "الرسالة الجامعة والتذكرة النافعة",
+ "title_translit": "al-Risāla al-Jāmiʿa wa-l-Tadhkira al-Nāfiʿa",
+ "title_en": "The Comprehensive Epistle",
+ "author_ar": "الحبيب أحمد بن زين بن علوي الحبشي",
+ "author_death_ah": 1144,
+ "subject_ar": "أصول الدين وفقه العبادات والتزكية",
+ "form": "prose",
+ "primary": true,
+ "edition": {
+  "base": "alhabibumar.com lesson series «الرسالة الجامعة» (matn passages quoted in «نص الدرس مكتوب», lesson 1)",
+  "url": "https://alhabibumar.com/المواد-التعليمية/الدروس-العلمية/الرسالة-الجامعة",
+  "retrieved": "2026-12-15"
+ },
+ "sources": [
+  {
+   "id": "habibumar_l1",
+   "kind": "web lesson transcript (matn quoted separately from commentary)",
+   "url": "https://alhabibumar.com/المواد-التعليمية/الدروس-العلمية/الرسالة-الجامعة/الرسالة-الجامعة-1-مقدمة-الكتاب،-وأحكام-البسملة،",
+   "covers": [
+    "intro.u1",
+    "intro.u2"
+   ]
+  },
+  {
+   "id": "minhaj_1435",
+   "kind": "publisher description quoting the opening sentence",
+   "edition": "دار المنهاج، 1435هـ، عناية اللجنة العلمية بمركز دار المنهاج (ISBN 9789953541136)",
+   "url": "https://alminhaj.com/jmBqda",
+   "covers": [
+    "intro.u1 (partial)"
+   ]
+  },
+  {
+   "id": "goodreads",
+   "kind": "catalogue description quoting the opening sentence",
+   "url": "https://www.goodreads.com/book/show/41209932",
+   "covers": [
+    "intro.u1 (partial)"
+   ]
+  }
+ ],
+ "rights": {
+  "text": "Public domain (author d. 1144 AH / 1732 CE).",
+  "edition_note": "Only the author's words are included. No modern editorial apparatus, commentary or tashkeel from a copyrighted edition is reproduced."
+ },
+ "verification": {
+  "status": "partial",
+  "verified_units": [
+   "intro.u1",
+   "intro.u2"
+  ],
+  "method": "Each word appears verbatim in text retrieved from the cited pages. The first sentence is attested by three independent sources.",
+  "missing": "The author's opening khutba (before «وبعد») and everything after «أركان الإسلام خمسة:» are NOT included: the Claude Chat environment could not retrieve the rest verbatim, and the project never generates or reconstructs text. Import your own edition (Library → Import) to recite further."
+ },
+ "variants": [
+  {
+   "word_ids": [
+    "intro.u1.w7",
+    "intro.u1.w8"
+   ],
+   "note": "Punctuation/tanween placement only; identical after normalization.",
+   "readings": [
+    {
+     "source": "habibumar_l1",
+     "text": "الغزالي غالبًا، من"
+    },
+    {
+     "source": "minhaj_1435",
+     "text": "الغزالي غالباً. من"
+    }
+   ]
+  },
+  {
+   "word_ids": [
+    "intro.u1.w1",
+    "intro.u1.w2"
+   ],
+   "note": "The publisher blurb quotes the sentence as «هذه مسائل…» without «وبعدُ، فـ»; this is a quotation, not necessarily a textual variant.",
+   "readings": [
+    {
+     "source": "habibumar_l1",
+     "text": "وبعدُ، فهذه"
+    },
+    {
+     "source": "minhaj_1435",
+     "text": "هذه"
+    }
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "id": "intro",
+   "title_ar": "المقدمة",
+   "sections": [
+    {
+     "id": "intro.s1",
+     "title_ar": "مقدمة المؤلف (من «وبعد»)",
+     "units": [
+      {
+       "id": "intro.u1",
+       "type": "paragraph",
+       "text": "وبعدُ، فهذه مسائل مختصرة من بعض كتب حجة الإسلام الغزالي غالبًا، من عرفها وعمل بها نرجو له من الله أن يكون من أهل العلم ظاهرًا وباطنًا، وبالله التوفيق."
+      }
+     ]
+    },
+    {
+     "id": "intro.s2",
+     "title_ar": "أركان الإسلام (بداية الفصل فقط)",
+     "units": [
+      {
+       "id": "intro.u2",
+       "type": "paragraph",
+       "text": "أركان الإسلام خمسة:",
+       "truncated": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
