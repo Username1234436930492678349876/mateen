@@ -4,5 +4,5 @@ fastapi>=0.115          # tested 0.168.1
 uvicorn[standard]>=0.30 # tested 0.54.0
 numpy>=1.26             # tested 2.5.3
 rapidfuzz>=3.9          # tested 3.14.7
-faster-whisper>=1.1.0   # tested 1.2.1 (bundles Silero VAD v6; needs >=1.1 for "large-v3-turbo")
+faster-whisper>=1.2.1   # tested 1.2.1 (bundles Silero VAD v6; needs >=1.1 for "large-v3-turbo")
 onnxruntime>=1.17       # tested 1.29.0 (Silero VAD)
