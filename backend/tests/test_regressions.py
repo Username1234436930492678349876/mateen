@@ -85,6 +85,7 @@ def test_default_model_dir_is_project_models_folder(monkeypatch):
     assert Settings.from_env().model_dir == Path("D:/elsewhere")
 
 
+@pytest.mark.skipif(__import__("sys").platform != "win32", reason="Windows DLL search path only")
 def test_nvidia_dll_dirs_not_added_twice(tmp_path, monkeypatch):
     """The same site-packages folder was listed twice, so every CUDA DLL dir was added twice."""
     import os
@@ -93,7 +94,6 @@ def test_nvidia_dll_dirs_not_added_twice(tmp_path, monkeypatch):
 
     (tmp_path / "nvidia" / "cublas" / "bin").mkdir(parents=True)
     monkeypatch.setattr(cw, "_done", False)
-    monkeypatch.setattr(cw.os, "name", "nt")
     monkeypatch.setattr(cw.site, "getsitepackages", lambda: [str(tmp_path), str(tmp_path)])
     monkeypatch.setattr(cw.site, "getusersitepackages", lambda: str(tmp_path / "missing"))
     monkeypatch.setattr(cw.sys, "prefix", str(tmp_path / "missing"))
