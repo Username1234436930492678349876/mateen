@@ -173,7 +173,8 @@ scripts\start-backend.ps1 -Device cpu -Model small -Offline
 
 نرحّب بمساهمة المطوّرين، و**الناطقين بالعربية ومعلّمي المتون وطلابها**، والمختبِرين والكتّاب:
 مقابلة نص، أو تسجيل تسميع تجريبي، أو تحسين الواجهة العربية، أو العمل على محرّك المحاذاة. ابدأ
-بـ [CONTRIBUTING.md](CONTRIBUTING.md) والمسائل الموسومة `good first issue`، والتزم
+بـ [دليل المساهمة بالعربية](CONTRIBUTING.ar.md) و[دليل التثبيت بالعربية](docs/INSTALLATION.ar.md)
+والمسائل الموسومة `good first issue`، والتزم
 [ميثاق السلوك](CODE_OF_CONDUCT.md).
 
 ## الترخيص
